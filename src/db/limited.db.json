@@ -1,362 +1,139 @@
 {
   "items": [
     {
-      "id": "ltd_qiufeng_gongshang",
-      "name": "秋枫共赏",
+      "id": "ltd_linye_qinghui",
+      "name": "凛夜清辉·寒枝吐蕊",
       "cycle": "limited",
-      "path": "寮境 → 秋枫共赏",
+      "path": "召唤 → 凛夜清辉",
       "gainKind": [
-        "jade",
-        "medal"
+        "ssr"
       ],
-      "gain": {
-        "jade": 20
-      },
-      "gainNote": "花合战每日经验达 80 得 20 秋枫暖玉，活动后等量转为勾玉；满勤 14 天共 280 勾玉",
-      "start": "2026-10-14",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "每天捐秋韵红叶培育寮枫树；铃彦姬每天 17:00–23:00 在寮境起舞；10/28–11/10 可按寮秘宝进度领奖",
-      "children": [
-        {
-          "id": "ltd_qiufeng_gongshang_1"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_2"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_3"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_4"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_5"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_6"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_7"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_8"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_9"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_10"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_11"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_12"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_13"
-        },
-        {
-          "id": "ltd_qiufeng_gongshang_14"
-        }
-      ],
+      "start": "2026-12-05",
+      "deadline": "2026-12-06 23:59",
+      "until": "2026-12-07",
+      "note": "SSR/SP 概率 2.5 倍共 2 次；60 抽内必得头像框凛夜花；100 抽给随机 SSR/SP",
       "origin": "preset"
     },
     {
-      "id": "ltd_qiufeng_lingjiang",
-      "name": "秋枫共赏·领取奖励",
+      "id": "ltd_xiangfeng_keshiming",
+      "name": "相逢集结·刻世命",
       "cycle": "limited",
-      "path": "寮境 → 秋枫共赏",
+      "path": "活动页 → 相逢集结",
+      "gainKind": [
+        "blueTicket"
+      ],
+      "start": "2026-12-05",
+      "deadline": "2026-12-08 23:59",
+      "until": "2026-12-09",
+      "note": "连续登录参与集结战斗，共得 6 张神秘符咒、三星奉为达摩 3 个与 15 万金币",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_shouhu_qiyue",
+      "name": "守护的契约·绘星筑愿",
+      "cycle": "limited",
+      "path": "活动页 → 守护的契约",
+      "start": "2026-11-25",
+      "deadline": "2026-12-08 23:59",
+      "until": "2026-12-09",
+      "note": "每日活跃得晶莹愿星推进全服星空进度；满 100% 得星星画册；公益礼包另计",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_hanmian_ximeng",
+      "name": "酣眠遐梦",
+      "cycle": "limited",
+      "path": "活动页 → 酣眠遐梦",
+      "gainKind": [
+        "blackFrag",
+        "gold"
+      ],
+      "start": "2026-11-25",
+      "deadline": "2026-12-08 23:59",
+      "until": "2026-12-09",
+      "note": "幻游问梦与全寮解梦已于 12/1 结束；12/8 前仍可查看寮传记并领取璨梦之尘奖励",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_xingyun_bengbeng",
+      "name": "幸运蹦蹦跳",
+      "cycle": "limited",
+      "path": "活动页 → 幸运蹦蹦跳",
       "gainKind": [
         "blackFrag"
       ],
-      "start": "2026-10-28",
-      "deadline": "2026-11-10 23:59",
-      "until": "2026-11-11",
-      "note": "按本寮枫树与寮秘宝解锁进度领取，含御行达摩、御魂副本加成、逢魔之魂等奖励",
+      "start": "2026-11-25",
+      "deadline": "2026-12-08 23:59",
+      "until": "2026-12-09",
+      "note": "勾玉/魂玉买萝萝元气饮助山兔跳跃；好运萝卜币兑换御灵皮肤奎狼之豪与御行达摩碎片",
       "origin": "preset"
     },
     {
-      "id": "ltd_mengshen_danshiji",
-      "name": "萌神诞世记",
-      "cycle": "limited",
-      "path": "活动页 → 萌神诞世记",
-      "gainKind": [
-        "blackFrag"
-      ],
-      "start": "2026-10-14",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "消耗魂玉购买萌神扭扭币参与扭蛋；奖池含幼梦初晓系列装扮、御行达摩碎片与神秘的符咒",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_maozhanggui_pifuwu",
-      "name": "猫掌柜的皮肤屋",
-      "cycle": "limited",
-      "path": "活动页 → 猫掌柜的皮肤屋",
-      "gainKind": [
-        "skinTicket"
-      ],
-      "start": "2026-10-14",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "每天登录领 10 张酬宾刷新券；含绮罗联翩归、皮肤大酬宾和百色染裳三个活动",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_xingming_zhiyu",
-      "name": "星命之谕·回归",
-      "cycle": "limited",
-      "path": "活动页 → 星命之谕",
-      "start": "2026-10-14",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "使用星迹礼券抽取奖励；含梦山白藏主与神无月动态头像礼、限定配饰及表情",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_jinyi_zhaohuan",
-      "name": "今忆召唤·概率UP",
+      "id": "ltd_jinyi_guixing",
+      "name": "今忆召唤·归星逢华",
       "cycle": "limited",
       "path": "召唤 → 今忆召唤",
       "gainKind": [
         "ssr"
       ],
-      "start": "2026-10-14",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "本期 UP：福悦座敷童子、绘世花鸟卷、泷、猫川、歌留多、阿修罗；礼包屋同步上架推荐礼包",
+      "start": "2026-12-02",
+      "deadline": "2026-12-14 23:59",
+      "until": "2026-12-15",
+      "note": "自选一位 SSR/SP 概率 UP 至 8%；500 抽必得；累计 100 抽得御行达摩",
       "origin": "preset"
     },
     {
-      "id": "ltd_ganyi_zhiyu",
-      "name": "甘饴之遇",
+      "id": "ltd_langying_yunjie",
+      "name": "狼影云结",
       "cycle": "limited",
-      "path": "活动页 → 甘饴之遇",
-      "gainKind": [
-        "jade",
-        "blackFrag"
-      ],
-      "start": "2026-10-21",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "每天完成逢魔之时得 1 张甘饴礼券，活动期最多 7 张；奖池含结界皮肤、装饰、动态头像礼、勾玉与御行达摩碎片",
+      "path": "活动页 → 狼影云结",
+      "start": "2026-12-02",
+      "deadline": "2026-12-15 23:59",
+      "until": "2026-12-16",
+      "note": "每天登录得 2 张邀请函玩狼呱杀；月夜狂想剧目逐日解锁；云结商店开放至 12/22",
       "children": [
         {
-          "id": "ltd_ganyi_zhiyu_1"
+          "id": "ltd_langying_yunjie_1"
         },
         {
-          "id": "ltd_ganyi_zhiyu_2"
+          "id": "ltd_langying_yunjie_2"
         },
         {
-          "id": "ltd_ganyi_zhiyu_3"
+          "id": "ltd_langying_yunjie_3"
         },
         {
-          "id": "ltd_ganyi_zhiyu_4"
+          "id": "ltd_langying_yunjie_4"
         },
         {
-          "id": "ltd_ganyi_zhiyu_5"
+          "id": "ltd_langying_yunjie_5"
         },
         {
-          "id": "ltd_ganyi_zhiyu_6"
+          "id": "ltd_langying_yunjie_6"
         },
         {
-          "id": "ltd_ganyi_zhiyu_7"
+          "id": "ltd_langying_yunjie_7"
+        },
+        {
+          "id": "ltd_langying_yunjie_8"
+        },
+        {
+          "id": "ltd_langying_yunjie_9"
+        },
+        {
+          "id": "ltd_langying_yunjie_10"
         }
       ],
       "origin": "preset"
     },
     {
-      "id": "ltd_shiyun_yuhun",
-      "name": "时运·御魂自选",
+      "id": "ltd_wankua_anyeyiju",
+      "name": "万华卡集·妄夜瑰局",
       "cycle": "limited",
-      "path": "八岐大蛇 → 时运御魂自选",
-      "gainKind": [
-        "soul"
-      ],
-      "start": "2026-10-21",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "每天 50 次时运效果；每类加成各选 1 种，共选 4 种御魂，选择后可随时更改",
-      "children": [
-        {
-          "id": "ltd_shiyun_yuhun_1"
-        },
-        {
-          "id": "ltd_shiyun_yuhun_2"
-        },
-        {
-          "id": "ltd_shiyun_yuhun_3"
-        },
-        {
-          "id": "ltd_shiyun_yuhun_4"
-        },
-        {
-          "id": "ltd_shiyun_yuhun_5"
-        },
-        {
-          "id": "ltd_shiyun_yuhun_6"
-        },
-        {
-          "id": "ltd_shiyun_yuhun_7"
-        }
-      ],
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_xianshi_fengmo_medal",
-      "name": "现世逢魔寮勋章UP",
-      "cycle": "limited",
-      "path": "逢魔之时 → 现世逢魔",
-      "gainKind": [
-        "medal"
-      ],
-      "start": "2026-10-21",
-      "deadline": "2026-10-27 23:59",
-      "until": "2026-10-28",
-      "note": "现世逢魔完成四次后的阴阳寮勋章收益翻倍",
-      "children": [
-        {
-          "id": "ltd_xianshi_fengmo_medal_1"
-        },
-        {
-          "id": "ltd_xianshi_fengmo_medal_2"
-        },
-        {
-          "id": "ltd_xianshi_fengmo_medal_3"
-        },
-        {
-          "id": "ltd_xianshi_fengmo_medal_4"
-        },
-        {
-          "id": "ltd_xianshi_fengmo_medal_5"
-        },
-        {
-          "id": "ltd_xianshi_fengmo_medal_6"
-        },
-        {
-          "id": "ltd_xianshi_fengmo_medal_7"
-        }
-      ],
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_fengmo_yanwu",
-      "name": "逢魔演武",
-      "cycle": "limited",
-      "path": "活动页 → 逢魔演武",
-      "gainKind": [
-        "soul"
-      ],
-      "start": "2026-10-22",
-      "deadline": "2026-10-28 23:59",
-      "until": "2026-10-29",
-      "note": "每天 5 次挑战，最多存储 15 次；击败演武地震鲶得六星御魂、六星首领御魂、大蛇的逆鳞和逢魔之魂",
-      "children": [
-        {
-          "id": "ltd_fengmo_yanwu_1"
-        },
-        {
-          "id": "ltd_fengmo_yanwu_2"
-        },
-        {
-          "id": "ltd_fengmo_yanwu_3"
-        },
-        {
-          "id": "ltd_fengmo_yanwu_4"
-        },
-        {
-          "id": "ltd_fengmo_yanwu_5"
-        },
-        {
-          "id": "ltd_fengmo_yanwu_6"
-        },
-        {
-          "id": "ltd_fengmo_yanwu_7"
-        }
-      ],
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_xianshi_yaoyue_shanghai",
-      "name": "现世妖约·上海五角场",
-      "cycle": "limited",
-      "path": "现世妖约 → 上海五角场",
-      "gainKind": [
-        "jade"
-      ],
-      "start": "2026-10-16",
-      "deadline": "2026-10-29 23:59",
-      "until": "2026-10-30",
-      "note": "上海五角场 30 公里内可挑战策划鼠，非范围内可加入其他阴阳师的队伍；奖励含头像框、插画、现世符咒与勾玉",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_tangguo_qimiaoye",
-      "name": "糖果奇妙夜",
-      "cycle": "limited",
-      "path": "活动页 → 糖果奇妙夜",
-      "start": "2026-10-21",
-      "deadline": "2026-11-03 23:59",
-      "until": "2026-11-04",
-      "note": "每天可带捣蛋跟班去好友家捣蛋 1 次；完成每日任务与成就得奇趣糖糖，可领小纸人皮肤与限定装扮",
-      "children": [
-        {
-          "id": "ltd_tangguo_qimiaoye_1"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_2"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_3"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_4"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_5"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_6"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_7"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_8"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_9"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_10"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_11"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_12"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_13"
-        },
-        {
-          "id": "ltd_tangguo_qimiaoye_14"
-        }
-      ],
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_baiguiyi_bafang",
-      "name": "百鬼弈·八方来客",
-      "cycle": "limited",
-      "path": "町中 → 百鬼弈",
-      "start": "2026-10-26",
-      "deadline": "2026-11-22 23:59",
-      "until": "2026-11-23",
-      "note": "来客式神属性提升并额外携带一套初始御魂；镰鼬兄弟可能乱入，击败后同样累计胜场",
+      "path": "活动页 → 万华卡集",
+      "start": "2026-12-02",
+      "deadline": "2026-12-22 23:59",
+      "until": "2026-12-23",
+      "note": "狼影云结掉落随机万华牌；云结商店限购 30 次；杂货铺 25 勾玉一包",
       "origin": "preset"
     },
     {
@@ -366,36 +143,6 @@
       "path": "町中 → 百鬼棋局",
       "start": "2026-10-21",
       "note": "六道之门赛季已开启，结束时间待定；新增六道、遗念、回响、常世羁绊与多名式神",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_feiyu_lingyun",
-      "name": "飞羽凌云",
-      "cycle": "limited",
-      "path": "庭院 → 地藏像 / 大天狗·高天铁羽",
-      "gainKind": [
-        "ssr",
-        "blueTicket",
-        "blackFrag"
-      ],
-      "start": "2026-10-29",
-      "deadline": "2026-11-11 23:59",
-      "until": "2026-11-12",
-      "note": "参与围场赛事与赛事训练完成任务，可得 SSR/SP式神召唤券、神秘的符咒、御行达摩碎片、专属装扮与限定动态头像框",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_feichi_tiandi",
-      "name": "飞驰天地·此心寻义",
-      "cycle": "limited",
-      "path": "召唤 → 飞驰天地·此心寻义",
-      "gainKind": [
-        "ssr"
-      ],
-      "start": "2026-10-28",
-      "deadline": "2026-11-08 23:59",
-      "until": "2026-11-09",
-      "note": "UR 大天狗·高天铁羽限定召唤；60 抽内必得 SSR/SP/UR，累计 40 抽额外随机 SSR/SP/UR，最多 450 抽必得当期 UR",
       "origin": "preset"
     }
   ]
