@@ -44,3 +44,7 @@ coverage/
 
 # 本机部署脚本（含服务器上的绝对路径，不随仓库分发）
 /update.sh
+
+# 定时更新链路的运行期缓存（公告原文快照 / 每次运行的日志）
+# 保留：tools/automation/data/curated.json（人工核定）与 parse-log.md（复核记录）
+tools/automation/state/
