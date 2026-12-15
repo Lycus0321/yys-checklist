@@ -321,6 +321,10 @@ function appendChangelog({ today, pruned, added, updated, counts, dataVersion, l
   const prunedTxt = pruned.length ? `；归档 ${pruned.length} 条已结束条目${pruned.length <= 12 ? `（${pruned.map((x) => x.id).join('、')}）` : ''}` : '';
   const updatedTxt = updated.length ? `；续期/改写 ${updated.length} 条（${updated.map((x) => x.id).join('、')}）` : '';
   const addedTxt = added.length ? `；新增 ${added.length} 条：${added.map((x) => `${x.name}（${x.id}）`).join('、')}` : '';
+  // 幂等：同一天重跑不重复追加（第二次跑常常只是补 parse-log / 重算 meta）
+  if (md.split('\n').some((l) => l.startsWith(`- 定时更新（${today}）：`))) {
+    return;
+  }
   const line = `- 定时更新（${today}）：${srcTxt}更新限时活动${prunedTxt}${updatedTxt}${addedTxt}；数据版本升为 \`${dataVersion}\`，\`meta.gainKindNote\` 计数同步为 ${counts.total}/${counts.total} 条、${counts.withGain} 条带 \`gain\`／${counts.gainLeaves} 个计收益叶子；\`npm run db:check\` 复核见本次提交\n`;
   md = md.replace(anchor, `${anchor}${line}`);
   fs.writeFileSync(p, md, 'utf8');
