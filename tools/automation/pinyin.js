@@ -37,7 +37,7 @@ export const PINYIN = {
   术: 'shu', 印: 'yin', 共: 'gong', 鸣: 'ming', 小: 'xiao', 纸: 'zhi', 人: 'ren',
   插: 'cha', 画: 'hua', 寻: 'xun', 都: 'du', 市: 'shi', 阴: 'yin', 阳: 'yang', 谎: 'huang', 言: 'yan',
   造: 'zao', 力: 'li', 免: 'mian', 费: 'fei', 惠: 'hui', 比: 'bi', 寿: 'shou', 阁: 'ge',
-  赞: 'zan', 助: 'zhu', 庇: 'bi', 佑: 'you', 灵: 'ling', 宠: 'chong', 下: 'xia', 中: 'zhong', 空: 'kong', 极: 'ji', 品: 'pin',
+  赞: 'zan', 助: 'zhu', 庇: 'bi', 佑: 'you', 灵: 'ling', 宠: 'chong', 下: 'xia', 逐: 'zhu', 英: 'ying', 中: 'zhong', 空: 'kong', 极: 'ji', 品: 'pin',
 };
 
 /** 把条目名转成 id 片段；不认识的汉字退化成 `x<码点16进制>`，结果永远匹配 [a-z0-9_] */

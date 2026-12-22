@@ -175,6 +175,13 @@ export function runUpdate({ dry = false, now = new Date() } = {}) {
   for (const raw of curated) {
     const it = orderItem({ ...raw, until: raw.until || untilOf(raw.deadline), origin: 'preset', cycle: 'limited' });
     assertItem(it, `curated/${it.id}`);
+    // 人工核定条目也要守归档口径：deadline 日期已过的不再塞回来（否则每轮都会复活已结束活动）
+    const dd = it.deadline ? String(it.deadline).slice(0, 10) : null;
+    const expired = (it.until && it.until < today) || (dd && dd < today);
+    if (expired && !/待定|未公布|以游戏内为准|待核/.test(it.note || '')) {
+      log(`[update]   · curated ${it.id}（${it.name}）已过期，归档不再收录`);
+      continue;
+    }
     const idx = kept.findIndex((x) => x.id === it.id);
     if (idx >= 0) {
       if (JSON.stringify(kept[idx]) !== JSON.stringify(it)) updated.push(it.id);

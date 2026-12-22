@@ -59,6 +59,7 @@ export function normalizeDate(str, opts = {}) {
   const date = `${y}-${pad(mo)}-${pad(d)}`;
   let time = null;
   if (/维护后/.test(rest)) time = '10:00';
+  else if (/维护前/.test(rest)) time = '05:00'; // 公告写"维护前"时，活动在当天维护开服前结束
   else {
     const tm = /(\d{1,2}):(\d{2})/.exec(rest);
     if (tm) time = `${pad(Number(tm[1]))}:${tm[2]}`;
@@ -90,7 +91,9 @@ export function findWindows(text, announceDate) {
     if (!a) continue;
     const b = normalizeDate(m[2], { year, afterDate: a.date });
     if (!b) continue;
-    const deadlineTime = m[3] ? (/维护后/.test(m[3]) ? '10:00' : m[3]) : '23:59';
+    const deadlineTime = m[3]
+      ? (/维护后/.test(m[3]) ? '10:00' : /维护前/.test(m[3]) ? '05:00' : m[3])
+      : '23:59';
     let start = `${a.date} ${a.time || '10:00'}`;
     const deadline = `${b.date} ${deadlineTime}`;
     if (deadline <= start) continue;
@@ -156,7 +159,7 @@ export function splitBlocks(text) {
  *   公示/优化/修复 = 公告体｜创作激励/内容征集 = 站外活动｜曜之阁 = 常驻商店
  */
 const SKIP_HEAD_RE =
-  /新区|新服|礼包|福袋|礼盒|公示|优化|修复|调整说明|维护公告|皮肤屋|商店上新|小纸人|插画商店|拼购|花合战|曜之阁|创作激励|内容征集|投稿|大触觉醒|联动系列皮肤|谎言之下|限时上架|返场/;
+  /新区|新服|礼包|福袋|礼盒|公示|优化|修复|调整说明|维护公告|皮肤屋|商店上新|小纸人|插画商店|拼购|花合战|曜之阁|创作激励|内容征集|投稿|大触觉醒|联动系列皮肤|谎言之下|限时上架|返场|限时折扣|皮肤屋折扣/;
 
 /** 正文里只要出现"限购"就基本是礼包分节（活动本体不会写限购次数） */
 function looksLikeShop(blockText) {
