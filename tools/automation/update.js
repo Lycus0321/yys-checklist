@@ -21,6 +21,7 @@ import {
   readJson,
   readState,
   todayCN,
+  nowCNString,
   writeJson,
 } from './util.js';
 import { parseAnnouncement, dedupeDrafts, yearOf } from './parse.js';
@@ -40,6 +41,14 @@ function nameCore(name) {
     .replace(/[·・•\s、，,。:：]/g, '')
     .replace(/(活动|召唤|开启|上新)$/g, '')
     .toLowerCase();
+}
+
+/** 条目是否已过期：until 早于今天，或 deadline 时刻已过（按北京时间精确到分钟） */
+function isExpired(it, today, nowCN) {
+  if (it.until && it.until < today) return true;
+  if (!it.deadline) return false;
+  const dl = String(it.deadline).length === 10 ? `${it.deadline} 23:59` : String(it.deadline);
+  return dl < nowCN;
 }
 
 const ITEM_KEY_ORDER = [
@@ -86,6 +95,7 @@ function logDraft(d, lines) {
 
 export function runUpdate({ dry = false, now = new Date() } = {}) {
   const today = todayCN(now);
+  const nowCN = nowCNString(now);
   const state = readState('announcements.json', { announcements: {} });
   const anns = Object.values(state.announcements || {});
   if (!anns.length) throw new Error('没有公告缓存，先跑 node tools/automation/fetch.js');
@@ -102,9 +112,7 @@ export function runUpdate({ dry = false, now = new Date() } = {}) {
   // 1) 归档：`until` 已过的自动删（`db:check` 只警告不删，周任务负责清）
   const pruned = [];
   for (const it of before) {
-    const deadlineDate = it.deadline ? String(it.deadline).slice(0, 10) : null;
-    const expired = (it.until && it.until < today) || (deadlineDate && deadlineDate < today);
-    if (expired && !/待定|未公布|以游戏内为准|待核/.test(it.note || '')) {
+    if (isExpired(it, today, nowCN) && !/待定|未公布|以游戏内为准|待核/.test(it.note || '')) {
       pruned.push(it);
     }
   }
@@ -116,6 +124,7 @@ export function runUpdate({ dry = false, now = new Date() } = {}) {
   for (const d of drafts) {
     if (d.meta.expired) continue;
     const it = orderItem({ ...d.item, until: untilOf(d.item.deadline) });
+    if (isExpired(it, today, nowCN)) continue;
     try {
       assertItem(it, d.item.id);
     } catch (e) {
@@ -175,10 +184,8 @@ export function runUpdate({ dry = false, now = new Date() } = {}) {
   for (const raw of curated) {
     const it = orderItem({ ...raw, until: raw.until || untilOf(raw.deadline), origin: 'preset', cycle: 'limited' });
     assertItem(it, `curated/${it.id}`);
-    // 人工核定条目也要守归档口径：deadline 日期已过的不再塞回来（否则每轮都会复活已结束活动）
-    const dd = it.deadline ? String(it.deadline).slice(0, 10) : null;
-    const expired = (it.until && it.until < today) || (dd && dd < today);
-    if (expired && !/待定|未公布|以游戏内为准|待核/.test(it.note || '')) {
+    // 人工核定条目也要守归档口径：deadline 时刻已过的不再塞回来（否则每轮都会复活已结束活动）
+    if (isExpired(it, today, nowCN) && !/待定|未公布|以游戏内为准|待核/.test(it.note || '')) {
       log(`[update]   · curated ${it.id}（${it.name}）已过期，归档不再收录`);
       continue;
     }
@@ -219,6 +226,18 @@ export function runUpdate({ dry = false, now = new Date() } = {}) {
     return da < db ? -1 : da > db ? 1 : 0;
   });
 
+  // 最终差异统计：以「库里原本的条目」对比「本轮真正写出的条目」为准。
+  // 中途被 curated 去重/剔除的自动稿不能算"新增"——否则日志和 CHANGELOG 会写出 32 条这种虚数。
+  const afterItems = kept.map(orderItem);
+  const beforeById = new Map(before.map((x) => [x.id, x]));
+  const finalIds = new Set(afterItems.map((x) => x.id));
+  const canonical = (o) => JSON.stringify(Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]])));
+  const finalAdded = afterItems.filter((x) => !beforeById.has(x.id));
+  const finalRemoved = before.filter((x) => !finalIds.has(x.id));
+  const finalUpdated = afterItems.filter(
+    (x) => beforeById.has(x.id) && canonical(orderItem(x)) !== canonical(orderItem(beforeById.get(x.id))),
+  );
+
   // 5) 写 parse-log（人工复核入口）
   ensureDir(DATA_DIR);
   const lines = [
@@ -226,9 +245,9 @@ export function runUpdate({ dry = false, now = new Date() } = {}) {
     '',
     `- 解析公告：${recent.length} 篇（最近 30 天）`,
     `- 草稿条目：${drafts.length}（按 id 去重后）`,
-    `- 本次归档：${pruned.length} 条${pruned.length ? `（${pruned.map((x) => x.id).join('、')}）` : ''}`,
-    `- 本次新增：${added.length} 条${added.length ? `（${added.join('、')}）` : ''}`,
-    `- 本次改写：${updated.length} 条${updated.length ? `（${updated.join('、')}）` : ''}`,
+    `- 本次归档：${finalRemoved.length} 条${finalRemoved.length ? `（${finalRemoved.map((x) => x.id).join('、')}）` : ''}`,
+    `- 本次新增：${finalAdded.length} 条${finalAdded.length ? `（${finalAdded.map((x) => x.id).join('、')}）` : ''}`,
+    `- 本次改写：${finalUpdated.length} 条${finalUpdated.length ? `（${finalUpdated.map((x) => x.id).join('、')}）` : ''}`,
     '',
     '> 奖励类型的 token 命中来自 `tools/automation/lexicon.js` 的人工核定词表，不是启发式正则；',
     '> 命中明细逐条列出，请人工复核后再提交（`docs/06` 红线第 7 条）。',
@@ -252,29 +271,28 @@ export function runUpdate({ dry = false, now = new Date() } = {}) {
   if (!dry) fs.writeFileSync(logPath, `${lines.join('\n')}\n`, 'utf8');
 
   // 6) 汇总 + 写盘（meta 的计数是**全库**口径，与 db:check 的「条目库」一致）
-  const afterItems = kept.map(orderItem);
   const itemsDb = readJson('src/db/items.db.json');
   const counts = computeCounts([...itemsDb.items, ...afterItems]);
   const dataVersion = `${today.replace(/-/g, '.')}-限时活动更新`;
 
   if (!dry) {
     writeJson('src/db/limited.db.json', { items: afterItems });
-    syncMeta({ today, dataVersion, counts, added: added.length, updated: updated.length, pruned: pruned.length });
+    syncMeta({ today, dataVersion, counts, added: finalAdded.length, updated: finalUpdated.length, pruned: finalRemoved.length });
     appendChangelog({
       today,
-      pruned,
-      added: afterItems.filter((x) => added.includes(x.id)),
-      updated: afterItems.filter((x) => updated.includes(x.id)),
+      pruned: finalRemoved,
+      added: finalAdded,
+      updated: finalUpdated,
       counts,
       dataVersion,
       latest: recent.slice().sort((a, b) => (a.date < b.date ? 1 : -1))[0],
     });
   }
 
-  log(`[update] 归档 ${pruned.length} · 新增 ${added.length} · 改写 ${updated.length} → 现有 ${afterItems.length} 条`);
+  log(`[update] 归档 ${finalRemoved.length} · 新增 ${finalAdded.length} · 改写 ${finalUpdated.length} → 现有 ${afterItems.length} 条`);
   log(`[update] 数据版本 → ${dataVersion}`);
   log(`[update] 复核日志 → ${path.relative(ROOT, logPath)}`);
-  return { today, dataVersion, counts, pruned, added, updated, items: afterItems, dry };
+  return { today, dataVersion, counts, pruned: finalRemoved, added: finalAdded, updated: finalUpdated, items: afterItems, dry };
 }
 
 export function computeCounts(items) {

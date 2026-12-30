@@ -12,6 +12,7 @@
 ## [Unreleased]
 
 ### 数据
+- 定时更新（2026-12-30）：按 2026-12-29 维护更新公告（https://yys.163.com/news/update/20261229/23024_1324416.html）更新限时活动；归档 9 条已结束条目（ltd_wankua_anyeyiju、ltd_yunshi_jiacheng、ltd_fengnian_tansuo、ltd_dansheng_qingdian、ltd_mingjuwugui、ltd_keshilitie、ltd_xiangyanshangdian、ltd_keshiming_zhuijuhuijuan、ltd_fuling_zhengzhan）；续期/改写 2 条（ltd_xingju_huigui、ltd_fuqishang）；新增 15 条：灯火寄新岁（ltd_denghuo_jixinsui）、珍奇猫町（ltd_zhenqi_maoting）、伊吹食肆（ltd_yichui_shisi）、知世的摄影大作战（ltd_zhishi_sheying）、祈愿福礼（ltd_qiyuanfuli）、绮梦写真（ltd_qimeng_xiezhen）、剧幕迭呈·绮想联翩（ltd_jumu_qixiang）、剧幕迭呈·返场召唤（ltd_jumu_fanchang）、联动式神育成助力（ltd_liandong_yucheng）、消费赠礼（ltd_xiaofei_zengli）、倚梦飞行（ltd_yimeng_feixing）、幸运抓抓乐（ltd_xingyun_zhualele）、新梦逢樱（ltd_xinmeng_fengying）、风物商铺（ltd_yimeng_shangpu）、启幕名柬（ltd_yimeng_mingjian）；数据版本升为 `2026.12.30-限时活动更新`，`meta.gainKindNote` 计数同步为 88/88 条、16 条带 `gain`／21 个计收益叶子；`npm run db:check` 复核见本次提交
 - 定时更新（2026-12-22）：按 2026-12-15 维护更新公告（https://yys.163.com/news/update/20261215/23024_1322971.html）更新限时活动；归档 4 条已结束条目（ltd_langying_yunjie、ltd_changhuanzhiye、ltd_qiyuanfuli、ltd_yimingpoju）；续期/改写 3 条（ltd_mingjuwugui、ltd_fuqishang、ltd_wanhuakaji）；新增 4 条：运势加成掉落（ltd_yunshi_jiacheng）、丰年·探索妖怪额外加成（ltd_fengnian_tansuo）、寻龙逐英·S2赛季（ltd_xunlong_zhuying）、寻龙逐英·典藏应援（ltd_xunlong_yanying）；数据版本升为 `2026.12.22-限时活动更新`，`meta.gainKindNote` 计数同步为 82/82 条、16 条带 `gain`／21 个计收益叶子；`npm run db:check` 复核见本次提交
 - 定时更新（2026-12-15）：按 2026-12-08 维护更新公告（https://yys.163.com/news/update/20261208/23024_1322399.html）更新限时活动；续期/改写 4 条（ltd_qiyuanfuli、ltd_mingjuwugui、ltd_fuqishang、ltd_wanhuakaji）；数据版本升为 `2026.12.15-限时活动更新`，`meta.gainKindNote` 计数同步为 83/83 条、16 条带 `gain`／21 个计收益叶子；`npm run db:check` 复核见本次提交
 
@@ -19,6 +20,7 @@
 - `limited.db.json` 按 2026-10-14 / 10-21 维护公告更新（25 → 16）：归档全部已结束条目，续期今忆召唤，补录秋枫共赏及其领奖窗口、萌神诞世记、猫掌柜的皮肤屋、星命之谕、甘饴之遇、时运御魂自选、现世逢魔寮勋章UP、逢魔演武、现世妖约·上海五角场、糖果奇妙夜、百鬼弈、百鬼棋局、飞羽凌云与飞驰天地·此心寻义；数据版本升为 `2026.10.27-限时活动更新`，`npm run db:check` → 82 条条目 · 38 行字典 · 0 错误
 
 ### 修复
+- 自动化周更：限时活动归档由“按日期”改为“按北京时间时刻”判断（当天 05:00 截止的活动不再滞留到日终）；`parse-log` 与 CHANGELOG 的新增/改写条数改按最终差异统计，不再计入中途被剔除的自动稿
 
 - **Android 结界卡通知缺少即时验证与原生说明**（2026-10-27 用户："apk端设置结界卡 没有通知"）：模拟器验证确认收/续点闹钟已正确交给 Android 系统，首个提醒要等到下一个 6 小时节点；设置页新增原生专属「测试通知」按钮（约 1 秒后显示），并把“关闭应用后不保证触发”的错误网页文案改为原生系统调度说明。Android `versionCode` 升为 `10401`；ESLint 同步排除 `android/` 原生构建目录
 - `db:calibrate` 生成的录入门架仍把已删除的 `other` 写进 `gainKind`，改为现存的 `blueTicket`，避免照模板录入后被 `db:check` 判错

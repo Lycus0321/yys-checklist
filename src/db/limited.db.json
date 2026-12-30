@@ -1,146 +1,6 @@
 {
   "items": [
     {
-      "id": "ltd_wankua_anyeyiju",
-      "name": "万华卡集·妄夜瑰局",
-      "cycle": "limited",
-      "path": "活动页 → 万华卡集",
-      "start": "2026-12-02",
-      "deadline": "2026-12-22 23:59",
-      "until": "2026-12-23",
-      "note": "狼影云结掉落随机万华牌；云结商店限购 30 次；杂货铺 25 勾玉一包",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_xingju_huigui",
-      "name": "星聚回归",
-      "cycle": "limited",
-      "path": "活动页 → 星聚回归",
-      "gainKind": [
-        "blackFrag"
-      ],
-      "gainNote": "待星归奖励御行达摩(碎片)、四星奉为达摩等，碎片不计固定数值",
-      "condition": "阴阳师等级≥20级",
-      "start": "2026-12-09",
-      "deadline": "2026-12-22 23:59",
-      "until": "2026-12-23",
-      "note": "绑定邀请码邀回归玩家；待星归与星重聚两段任务",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_yunshi_jiacheng",
-      "name": "运势加成掉落",
-      "cycle": "limited",
-      "path": "探索 / 御魂 / 觉醒副本",
-      "start": "2026-12-16",
-      "deadline": "2026-12-22 23:59",
-      "until": "2026-12-23",
-      "note": "御魂、觉醒、探索副本概率掉落金币/经验/觉醒材料/御魂加成道具",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_fengnian_tansuo",
-      "name": "丰年·探索妖怪额外加成",
-      "cycle": "limited",
-      "path": "探索 → 探索副本",
-      "start": "2026-12-16",
-      "deadline": "2026-12-22 23:59",
-      "until": "2026-12-23",
-      "note": "探索副本小怪额外携带一个加成效果，可按需选择挑战",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_dansheng_qingdian",
-      "name": "师走诞生庆典",
-      "cycle": "limited",
-      "path": "活动页 → 诞生庆典",
-      "start": "2026-12-17",
-      "deadline": "2026-12-23 23:59",
-      "until": "2026-12-24",
-      "note": "生日派对 12/17-19 20:00 开启；诞生之遇召唤 12/17-12/31 另行记录",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_mingjuwugui",
-      "name": "命局无归",
-      "cycle": "limited",
-      "path": "活动页 → 命局无归",
-      "gainKind": [
-        "blueTicket"
-      ],
-      "gainNote": "虹鸦羽兑换 SSR/SP 式神召唤券；主货币虹鸦羽不计入固定收益",
-      "start": "2026-12-09",
-      "deadline": "2026-12-29 23:59",
-      "until": "2026-12-30",
-      "note": "归席补给/牌中幻境/罪狱试炼/困兽弈局/血宴再临 12/22 23:59 结束；偿还之夜 12/16 起",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_keshilitie",
-      "name": "刻世礼帖",
-      "cycle": "limited",
-      "path": "活动页 → 命局无归 → 刻世礼帖",
-      "gainKind": [
-        "blackFrag"
-      ],
-      "gainNote": "结界手札含御行达摩(碎片)、心界卡牌与体力；不含固定数值",
-      "start": "2026-12-09",
-      "deadline": "2026-12-29 23:59",
-      "until": "2026-12-30",
-      "note": "任务 12/22 23:59 截止；领奖开放至 12/29 23:59，心界手札另购",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_xiangyanshangdian",
-      "name": "飨筵商店",
-      "cycle": "limited",
-      "path": "活动页 → 命局无归 → 飨筵商店",
-      "gainKind": [
-        "blueTicket"
-      ],
-      "gainNote": "虹鸦羽兑换 SSR/SP 式神召唤券；皮肤与头像框不计入固定收益",
-      "start": "2026-12-09",
-      "deadline": "2026-12-29 23:59",
-      "until": "2026-12-30",
-      "note": "兑换久次良·白露拾秋、SSR/SP 召唤券、御行达摩、头像框与插画",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_keshiming_zhuijuhuijuan",
-      "name": "刻世命追忆绘卷",
-      "cycle": "limited",
-      "path": "活动页 → 追忆绘卷",
-      "gainNote": "契约书碎片与头像框，无固定收益数值",
-      "start": "2026-12-09",
-      "deadline": "2026-12-29 23:59",
-      "until": "2026-12-30",
-      "note": "捐献绘卷碎片修复追忆绘卷，共 6 章；排行奖励契约书碎片与头像框",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_fuling_zhengzhan",
-      "name": "赴灵征战",
-      "cycle": "limited",
-      "path": "活动页 → 赴灵征战",
-      "condition": "等级≥60级或单人通关巫女大蛇·悲鸣",
-      "start": "2026-12-16",
-      "deadline": "2026-12-29 23:59",
-      "until": "2026-12-30",
-      "note": "契灵讨伐、奇缘试炼、夜逢灵缘；本期 UP 契灵镇墓兽、火灵",
-      "origin": "preset"
-    },
-    {
-      "id": "ltd_fuqishang",
-      "name": "福气赏",
-      "cycle": "limited",
-      "path": "商店 → 招福达摩 → 福气赏",
-      "start": "2026-12-09",
-      "deadline": "2026-12-30 05:00",
-      "until": "2026-12-30",
-      "note": "福气赏礼券随机召唤；积分可在福气赏商店兑换道具",
-      "origin": "preset"
-    },
-    {
       "id": "ltd_dansheng_zhiyu",
       "name": "诞生之遇召唤",
       "cycle": "limited",
@@ -186,6 +46,17 @@
       ]
     },
     {
+      "id": "ltd_denghuo_jixinsui",
+      "name": "灯火寄新岁",
+      "cycle": "limited",
+      "path": "活动页 → 灯火寄新岁",
+      "start": "2026-12-31",
+      "deadline": "2027-01-03 23:59",
+      "until": "2027-01-04",
+      "note": "12/31 23:50 开启跨年会场；放飞祈愿灯，零点共赏烟花",
+      "origin": "preset"
+    },
+    {
       "id": "ltd_wanhuakaji",
       "name": "万华卡集·愿海诸相",
       "cycle": "limited",
@@ -197,6 +68,178 @@
       "origin": "preset"
     },
     {
+      "id": "ltd_zhenqi_maoting",
+      "name": "珍奇猫町",
+      "cycle": "limited",
+      "path": "活动页 → 喵喵剧场 → 珍奇猫町",
+      "gainKind": [
+        "soul",
+        "stamina"
+      ],
+      "gainNote": "珍奇猫町购入体力与御魂材料；喵爪币解锁珍品六星御魂",
+      "start": "2026-12-23",
+      "deadline": "2027-01-05 23:59",
+      "until": "2027-01-06",
+      "note": "巡回演出途中购买神秘商人商品；累积喵爪币解锁额外奖励",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_yichui_shisi",
+      "name": "伊吹食肆",
+      "cycle": "limited",
+      "path": "活动页 → 伊吹食肆",
+      "gainKind": [
+        "stamina",
+        "blackFrag",
+        "blueTicket"
+      ],
+      "gainNote": "喂小鱼干提升饱食度，阶段奖励含体力、御行达摩碎片、神秘的符咒",
+      "start": "2026-12-23",
+      "deadline": "2027-01-05 23:59",
+      "until": "2027-01-06",
+      "note": "购买活动礼包得小鱼干；饱食度满级收伊吹回礼，名帖头像限时上新",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_zhishi_sheying",
+      "name": "知世的摄影大作战",
+      "cycle": "limited",
+      "path": "活动页 → 知世的摄影大作战",
+      "gainKind": [
+        "blueTicket",
+        "blackFrag"
+      ],
+      "gainNote": "奖励含神秘的符咒·限时、御行达摩(碎片)与抓抓币",
+      "start": "2026-12-30",
+      "deadline": "2027-01-05 23:59",
+      "until": "2027-01-06",
+      "note": "网页活动探索地图、拍照分享；邀好友点赞得限时聊天挂件",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_qiyuanfuli",
+      "name": "祈愿福礼",
+      "cycle": "limited",
+      "path": "活动页 → 祈愿福礼",
+      "start": "2026-12-30",
+      "deadline": "2027-01-10 23:59",
+      "until": "2027-01-11",
+      "note": "15 级可领铜铃礼包；银月、金社逐日解锁，含头像框漾花舟",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_qimeng_xiezhen",
+      "name": "绮梦写真",
+      "cycle": "limited",
+      "path": "活动页 → 绮梦写真",
+      "start": "2026-12-23",
+      "deadline": "2027-01-10 23:59",
+      "until": "2027-01-11",
+      "note": "花合战每日任务得碎片×5；八岐大蛇每日最多掉5片，25片合成技能素材",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_jumu_qixiang",
+      "name": "剧幕迭呈·绮想联翩",
+      "cycle": "limited",
+      "path": "召唤 → 剧幕迭呈·绮想联翩",
+      "gainKind": [
+        "ssr"
+      ],
+      "gainNote": "召唤满40次得随机SSR/SP；60抽内必出SSR/SP",
+      "start": "2026-12-30",
+      "deadline": "2027-01-10 23:59",
+      "until": "2027-01-11",
+      "note": "联动第二弹：限定SSR知世&小可、雪兔&月；集5枚印花可召唤定向角色",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_jumu_fanchang",
+      "name": "剧幕迭呈·返场召唤",
+      "cycle": "limited",
+      "path": "召唤 → 剧幕迭呈·返场召唤",
+      "gainKind": [
+        "ssr"
+      ],
+      "gainNote": "60抽内必出SSR/SP；200/400抽得返场印花自选",
+      "start": "2026-12-30",
+      "deadline": "2027-01-10 23:59",
+      "until": "2027-01-11",
+      "note": "限定联动SSR木之本樱、李小狼返场；100抽得返场技能升级素材",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_liandong_yucheng",
+      "name": "联动式神育成助力",
+      "cycle": "limited",
+      "path": "活动页 → 联动式神育成助力",
+      "start": "2026-12-30",
+      "deadline": "2027-01-10 23:59",
+      "until": "2027-01-11",
+      "note": "限时活动得联动角色专属技能升级素材、姿度与装扮",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_xingju_huigui",
+      "name": "星聚回归",
+      "cycle": "limited",
+      "path": "活动页 → 星聚回归",
+      "gainKind": [
+        "blackFrag"
+      ],
+      "gainNote": "待星归奖励御行达摩(碎片)、四星奉为达摩等，碎片不计固定数值",
+      "condition": "阴阳师等级≥20级",
+      "start": "2026-12-30",
+      "deadline": "2027-01-12 23:59",
+      "until": "2027-01-13",
+      "note": "绑定邀请码邀回归玩家；联动表情包限时返场",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_xiaofei_zengli",
+      "name": "消费赠礼",
+      "cycle": "limited",
+      "path": "活动页 → 消费赠礼",
+      "start": "2026-12-23",
+      "deadline": "2027-01-12 23:59",
+      "until": "2027-01-13",
+      "note": "消费魂玉达档位赠魂玉奖励；特定档位可得返多多福袋",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_yimeng_feixing",
+      "name": "倚梦飞行",
+      "cycle": "limited",
+      "path": "活动页 → 倚梦飞行",
+      "start": "2026-12-30",
+      "deadline": "2027-01-12 23:59",
+      "until": "2027-01-13",
+      "note": "今日运势/绮想之夜/牌中事象/安可合战/绮想定格至1/12；名柬、商铺至1/19",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_xingyun_zhualele",
+      "name": "幸运抓抓乐",
+      "cycle": "limited",
+      "path": "活动页 → 幸运抓抓乐",
+      "start": "2026-12-30",
+      "deadline": "2027-01-12 23:59",
+      "until": "2027-01-13",
+      "note": "抓抓币抓娃娃得兑换券；换战斗主题、胧车、召唤屋与幕间",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_xinmeng_fengying",
+      "name": "新梦逢樱",
+      "cycle": "limited",
+      "path": "活动页 → 新梦逢樱",
+      "start": "2026-12-30",
+      "deadline": "2027-01-12 23:59",
+      "until": "2027-01-13",
+      "note": "奇缘梦杖抽取奖励；含限定动态头像礼、装扮与小动物小可",
+      "origin": "preset"
+    },
+    {
       "id": "ltd_xunlong_yanying",
       "name": "寻龙逐英·典藏应援",
       "cycle": "limited",
@@ -205,6 +248,43 @@
       "deadline": "2027-01-17 23:59",
       "until": "2027-01-18",
       "note": "参与过预选赛可应援一位式神；应援值最高者获专属赛季典藏皮肤",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_yimeng_shangpu",
+      "name": "风物商铺",
+      "cycle": "limited",
+      "path": "活动页 → 倚梦飞行 → 风物商铺",
+      "gainKind": [
+        "blueTicket"
+      ],
+      "gainNote": "桃心硬币兑换 SSR/SP 式神召唤券；皮肤与头像框另计",
+      "start": "2026-12-30",
+      "deadline": "2027-01-19 23:59",
+      "until": "2027-01-20",
+      "note": "桃心硬币兑换金鱼姬皮肤「画笔丹青」、召唤券、御行达摩与头像框",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_yimeng_mingjian",
+      "name": "启幕名柬",
+      "cycle": "limited",
+      "path": "活动页 → 倚梦飞行 → 启幕名柬",
+      "start": "2026-12-30",
+      "deadline": "2027-01-19 23:59",
+      "until": "2027-01-20",
+      "note": "任务开放至1/12；名柬进度解锁专属名染与点触，名产手信另购",
+      "origin": "preset"
+    },
+    {
+      "id": "ltd_fuqishang",
+      "name": "福气赏",
+      "cycle": "limited",
+      "path": "商店 → 招福达摩 → 福气赏",
+      "start": "2026-12-30",
+      "deadline": "2027-01-27 05:00",
+      "until": "2027-01-27",
+      "note": "福气赏礼券随机召唤；积分可在福气赏商店兑换道具",
       "origin": "preset"
     },
     {

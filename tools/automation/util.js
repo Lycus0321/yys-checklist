@@ -22,6 +22,12 @@ export function todayCN(now = new Date()) {
   return t.toISOString().slice(0, 10);
 }
 
+/** 北京时间的“现在” YYYY-MM-DD HH:mm（用于精确判断当天 05:00 截止这类时刻） */
+export function nowCNString(now = new Date()) {
+  const t = new Date(now.getTime() + 8 * 3600_000);
+  return t.toISOString().slice(0, 16).replace('T', ' ');
+}
+
 /** YYYY-MM-DD 加 n 天（纯日历运算，不受时区影响） */
 export function addDays(date, n) {
   const d = new Date(`${date}T00:00:00${TZ}`);
